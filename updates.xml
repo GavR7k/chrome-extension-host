@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gupdate xmlns="http://www.google.com/update2/response" protocol="2.0">
+  <app appid="hljcaeckccijenhjfekdhdnbiimbdjff">
+    <updatecheck codebase="https://GavR7k.github.io/chrome-extension-host/Code.crx" version="1.0.0"/>
+  </app>
+</gupdate>
