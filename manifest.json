@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Secure Masking Extension",
+  "version": "1.0",
+  "description": "Маскирует номера и блокирует ввод",
+  "permissions": [],
+  "host_permissions": ["https://fleet.yandex.ru/*"],
+  "content_scripts": [{
+    "matches": ["https://fleet.yandex.ru/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}
